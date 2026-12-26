@@ -1,6 +1,20 @@
 # Quiz Studio Models
 
-本仓库公开提供 Quiz Studio 离线公式识别所需的 **Pix2Text MFR-1.5 量化 ONNX** 模型文件（约 51 MB），仅包含模型权重和分词器，不包含用户数据或题库。
+本仓库是 Quiz Studio 的公开离线模型分发仓，提供离线公式识别所需的 **Pix2Text MFR-1.5 量化 ONNX** 模型文件（三个文件合计约 51 MB），仅包含模型权重和分词器，不包含用户数据或题库。
+
+## 关于 Quiz Studio
+
+Quiz Studio 是一款本地优先、离线可用的开源学习工具：把 Word、Excel、PPT、PDF、图片与扫描件整理成可作答、可判分、可复习的交互题库。应用本体不内置题库源文件，题库与学习记录默认只保存在本机；公式识别模型采用按需下载，下载后可在手机或电脑本地完全离线地把公式图片转成 LaTeX。
+
+- 项目介绍：[PROJECT_INTRO.md](https://github.com/FuGui666-alt/quiz-studio-releases/blob/main/PROJECT_INTRO.md)
+- 更新日志：[CHANGELOG.md](https://github.com/FuGui666-alt/quiz-studio-releases/blob/main/CHANGELOG.md)
+- 安装包与更新清单：[quiz-studio-releases](https://github.com/FuGui666-alt/quiz-studio-releases/releases)
+
+## 更新记录
+
+| 日期 | 内容 |
+| --- | --- |
+| 2026-12-26 | 首次公开 Pix2Text MFR-1.5 量化 ONNX 三文件（encoder、decoder、tokenizer），供 Quiz Studio 在「设置 → 离线公式识别（可选）」中按需下载并在本机校验大小与 SHA-256。 |
 
 ## 文件与校验
 
